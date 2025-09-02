@@ -1,0 +1,22 @@
+# Backend dependencies
+fastapi>=0.110.0
+uvicorn[standard]==0.24.0
+sqlalchemy==2.0.23
+pydantic>=2.6.0
+python-dotenv==1.0.0
+requests==2.31.0
+google-analytics-data==0.18.0
+google-auth==2.23.4
+google-auth-oauthlib==1.1.0
+google-auth-httplib2==0.1.1
+pandas>=2.2.0
+numpy>=1.26.0
+apscheduler==3.10.4
+
+# Frontend dependencies (Next.js - Node.js 기반)
+# streamlit과 plotly는 제거 (Next.js에서 처리)
+
+# Development dependencies
+pytest==7.4.3
+black==23.11.0
+flake8==6.1.0
